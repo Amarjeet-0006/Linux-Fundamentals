@@ -4,6 +4,11 @@
 
 This repository documents the essential Linux fundamentals required for cybersecurity, ethical hacking, and system administration. It covers basic to intermediate commands, file management, permissions, networking, and process control.
 
+Author-
+
+Amarjeet Singh
+Cybersecurity & Ethical Hacking Learner
+
 ---
 
 ##  1. Basic Linux Commands
